@@ -1,0 +1,77 @@
+block variables
+    - var menu = {
+    -   "Топ автомобилей 21 века": "index.html",
+    -   "Список самых лучших автомобилей": "table.html"
+    - }
+    - var fer = "Спортивный автомобиль, представленный в 2009 году на Франкфуртском автосалоне. Модельный год среднемоторного купе заявлен как 2010, производство и продажи стартовали в 2009 году. По данным на начало сентября 2010 года продано около 1 200 экземпляров."
+    - var nis = "Суперкар, выпускаемый компанией Nissan Motor. Представлен в качестве серийной модели в Токийском автосалоне 24 октября 2007 года, продажи начались в 2008 году в Японии, затем в США и Европе. В отличие от предшественников, выпускавшихся только для JDM и ограниченным тиражом поставлявшихся в Великобританию, имеется вариант с левым рулём."
+    - var su = "Спортивный седан/хетчбэк производства компании Subaru с более мощным двигателем и другими настройками подвески, в отличие от младшего собрата WRX"
+    - var ford = "Субкомпактный автомобиль, выпускавшийся компанией Ford Motor Company. Производится в Европе, Бразилии, Аргентине, Мексике, Венесуэле, Китае, Индии, Таиланде и Южной Африке."
+    - var lar = "Английский суперкар с гибридным двигателем, преемник McLaren F1, который производила компания McLaren Automotive."
+    - var toy = "Гибридный легковой автомобиль, выпускавшийся японской фирмой Toyota с 2009 по 2015 годы. Латинское слово prius в названии модели трактуется как первый, изначальный."
+    - var min = "Марка малолитражных автомобилей, разработанная в Великобритании компанией British Motor Corporation в 1958 году и выпускавшаяся различными автомобильными объединениями и холдингами до 2000 года."
+    - var bug = "Гиперкар компании Bugatti, производившийся с 2005 по 2015 год. Назван в честь французского легендарного гонщика Пьера Вейрона, победителя 1939 года в гонках 24 часа Ле-Мана."
+    - var bmw = "BMW 3 серии (кузов E46) выпускался с 1998 по 2003 год. Модель представлена в разных вариантах кузова: седан, купе, кабриолет и универсал (Touring)"
+    -var string = ["Название", "Год", "Страна", "Модель двигателя", "Объём двигателя (л)", "ЖаРазгон автомобиля до 100 км/ч"]
+
+    - var sortOptions = [
+    -   { value: "0", text: "Нет" },
+    -   { value: "1", text: "Название" },
+    -   { value: "2", text: "Год" },
+    -   { value: "3", text: "Страна" },
+    -   { value: "4", text: "Модель двигателя" },
+    -   { value: "5", text: "Объём двигателя" },
+    -   { value: "6", text: "Разгон автомобиля до 100 км/ч" }
+    - ]
+    - var s1 = [
+-   { name: "Bugatti Veyron", year: 2005, country: "Франция", engine: "W16, 4 турбонагнетателя", displacement: "8.0", acceleration: "2.5" },
+-   { name: "Volkswagen Golf GTI", year: 2005, country: "Германия", engine: "R4 TFSI", displacement: "2.0", acceleration: "7.2" },
+-   { name: "Rolls-Royce Phantom", year: 2003, country: "Великобритания", engine: "V12", displacement: "6.75", acceleration: "5.9" },
+-   { name: "Ferrari 458 Italia", year: 2009, country: "Италия", engine: "V8 атмосферный", displacement: "4.5", acceleration: "3.4" },
+-   { name: "Porsche Boxster (986)", year: 1996, country: "Германия", engine: "Оппозитный R6", displacement: "2.5", acceleration: "6.9" },
+-   { name: "BMW 320d (E46)", year: 1999, country: "Германия", engine: "R4 турбодизель", displacement: "2.0", acceleration: "10" },
+-   { name: "Ford Focus (Mk1)", year: 1998, country: "США", engine: "R4 бензин", displacement: "2.0", acceleration: "10" },
+-   { name: "Porsche 911 (993)", year: 1993, country: "Германия", engine: "Оппозитный R6", displacement: "3.6", acceleration: "5.3" },
+-   { name: "Renault Clio Williams", year: 1993, country: "Франция", engine: "R4 атмосферный", displacement: "2.0", acceleration: "7.8" },
+-   { name: "Lexus LFA", year: 2010, country: "Япония", engine: "V10 атмосферный", displacement: "4.8", acceleration: "3.7" },
+-   { name: "Toyota Prius (XW20)", year: 2004, country: "Япония", engine: "Гибрид (R4 + электродвигатель)", displacement: "1.5", acceleration: "10.9" },
+-   { name: "Mini Cooper (R50)", year: 2001, country: "Великобритания", engine: "R4 атмосферный", displacement: "1.6", acceleration: "9.2" },
+-   { name: "Nissan GT-R (R35)", year: 2008, country: "Япония", engine: "V6 битурбо", displacement: "3.8", acceleration: "3.5" },
+-   { name: "Ford Fiesta ST", year: 2012, country: "Германия", engine: "R4 турбо EcoBoost", displacement: "1.6", acceleration: "6.9" },
+-   { name: "Mitsubishi Lancer Evo VI Tommi Mäkinen", year: 2000, country: "Япония", engine: "R4 турбо", displacement: "2.0", acceleration: "4.6" },
+-   { name: "Subaru Impreza P1", year: 1999, country: "Япония", engine: "Оппозитный R4 турбо", displacement: "2.0", acceleration: "4.6" },
+-   { name: "Pagani Zonda (C12/C12S)", year: 1999, country: "Италия", engine: "V12 атмосферный (AMG)", displacement: "7.0", acceleration: "3.9" },
+-   { name: "Ariel Atom (Mk1)", year: 2000, country: "Великобритания", engine: "R4 атмосферный (Honda)", displacement: "2.0", acceleration: "3.0" },
+-   { name: "Range Rover (L405)", year: 2012, country: "Великобритания", engine: "V6/V8 бензин или дизель", displacement: "3.0", acceleration: "4.7" },
+-   { name: "Lamborghini Murciélago LP-670-4 SV", year: 2009, country: "Италия", engine: "V12 атмосферный", displacement: "6.5", acceleration: "3.2" },
+-   { name: "Honda S2000 (AP1)", year: 1999, country: "Япония", engine: "R4 атмосферный VTEC", displacement: "2.0", acceleration: "6.2" },
+-   { name: "Toyota Hilux", year: 1997, country: "Япония", engine: "R4 дизель/бензин", displacement: "3.0", acceleration: "12" },
+-   { name: "Audi A2", year: 1999, country: "Германия", engine: "R3/R4 бензин/дизель", displacement: "1.2", acceleration: "10" },
+-   { name: "Bentley Continental GT", year: 2003, country: "Великобритания", engine: "W12 битурбо", displacement: "6.0", acceleration: "4.7" },
+-   { name: "Audi TT (8N)", year: 1998, country: "Германия", engine: "R4 1.8T / V6 3.2", displacement: "1.8", acceleration: "7.4" },
+-   { name: "Mercedes-Benz S-класс (W221)", year: 2005, country: "Германия", engine: "V6/V8/V12", displacement: "3.0", acceleration: "4.6" },
+-   { name: "Land Rover Discovery 3 (LR3)", year: 2004, country: "Великобритания", engine: "V6 дизель / V8 бензин", displacement: "2.7", acceleration: "11" },
+-   { name: "Fiat 500 (Nuova)", year: 2007, country: "Италия", engine: "R2/R4 бензин/дизель", displacement: "1.4", acceleration: "13" },
+-   { name: "McLaren MP4-12C Spider", year: 2012, country: "Великобритания", engine: "V8 битурбо", displacement: "3.8", acceleration: "3.1" },
+-   { name: "Aston Martin V12 Vantage", year: 2009, country: "Великобритания", engine: "V12 атмосферный", displacement: "6.0", acceleration: "4.2" },
+-   { name: "Ferrari Enzo", year: 2002, country: "Италия", engine: "V12 атмосферный", displacement: "6.0", acceleration: "3.6" },
+-   { name: "Porsche Carrera GT", year: 2004, country: "Германия", engine: "V10 атмосферный", displacement: "5.7", acceleration: "3.9" },
+-   { name: "Lotus Elise (S1)", year: 1996, country: "Великобритания", engine: "R4 атмосферный", displacement: "1.8", acceleration: "6.5" },
+-   { name: "BMW 5-я серия (E39)", year: 1998, country: "Германия", engine: "R6/V8 (различные)", displacement: "2.0", acceleration: "7.5" },
+-   { name: "Lancia Delta Integrale Evo III", year: 1993, country: "Италия", engine: "R4 турбо", displacement: "2.0", acceleration: "5.7" },
+-   { name: "Ferrari 550 Maranello", year: 1996, country: "Италия", engine: "V12 атмосферный", displacement: "5.5", acceleration: "4.4" },
+-   { name: "Toyota GT86", year: 2012, country: "Япония", engine: "Оппозитный R4 атмосферный", displacement: "2.0", acceleration: "7.6" },
+-   { name: "Mercedes-Benz CLK 63 AMG Black Series", year: 2008, country: "Германия", engine: "V8 атмосферный", displacement: "6.2", acceleration: "4.0" },
+-   { name: "Jaguar F-Type V6 S", year: 2013, country: "Великобритания", engine: "V6 компрессор", displacement: "3.0", acceleration: "4.9" },
+-   { name: "Fiat Multipla", year: 1998, country: "Италия", engine: "R4 бензин/дизель", displacement: "1.9", acceleration: "12" },
+-   { name: "Ford GT", year: 2004, country: "США", engine: "V8 компрессор", displacement: "5.4", acceleration: "3.8" },
+-   { name: "Alfa Romeo 8C Spider", year: 2009, country: "Италия", engine: "V8 атмосферный", displacement: "4.7", acceleration: "4.5" },
+-   { name: "Mazda MX-5 (NC)", year: 2005, country: "Япония", engine: "R4 атмосферный", displacement: "1.8", acceleration: "7.9" },
+-   { name: "Ferrari FF", year: 2011, country: "Италия", engine: "V12 атмосферный", displacement: "6.3", acceleration: "3.7" },
+-   { name: "BMW X5 (E53)", year: 1999, country: "Германия", engine: "R6/V8", displacement: "3.0", acceleration: "7.5" },
+-   { name: "Honda Integra Type R (DC2)", year: 1998, country: "Япония", engine: "R4 атмосферный VTEC", displacement: "1.8", acceleration: "6.7" },
+-   { name: "Lamborghini Gallardo", year: 2003, country: "Италия", engine: "V10 атмосферный", displacement: "5.0", acceleration: "4.2" },
+-   { name: "Dacia Duster", year: 2010, country: "Румыния", engine: "R4 бензин/дизель", displacement: "1.5", acceleration: "10" },
+-   { name: "Opel Ampera", year: 2011, country: "Германия", engine: "Электро + ДВС-генератор", displacement: "2.0", acceleration: "9.0" },
+-   { name: "Audi RS2 Avant", year: 1994, country: "Германия", engine: "R5 турбо", displacement: "2.2", acceleration: "4.8" }
+- ]

@@ -1,0 +1,86 @@
+mixin createMenu(menu, active)
+    each value, key in menu 
+        if active == key 
+            a.active.header__menu.header__logo(href=value)=key 
+        else 
+            a.header__menu.header__menu-item-secondary(href=value)=key
+
+mixin createMenuTable(menu, active)
+    each value, key in menu 
+        if active == key 
+            a.active.header__menu.header__menu-item-secondary(href=value)=key 
+        else 
+            a.header__menu.header__logo(href=value)=key
+
+mixin createMenuCar(menu, active)
+    each value, key in menu
+        if key == "Топ автомобилей 21 века"
+            a.header__menu.header__menu-item-secondary(href= value)= key
+            a.active.header__menu.header__logo(href= "#")= active
+        else
+            a.header__menu.header__menu-item-secondary(href= value)= key
+
+mixin featured-card-right(title, text, image, href = '#')
+  .card.card__featured
+    .card__body
+      h2.card__title= title
+      p.card__text= text
+      a.card__link(href=href) Подробнее
+    img.card__image.card__image--right(src=image alt=title)
+
+mixin featured-card-left(title, text, image, href = '#')
+  .card.card__featured
+    img.card__image(src=image alt=title)
+    .card__body
+      h2.card__title= title
+      p.card__text= text
+      a.card__link(href=href) Подробнее
+
+mixin compact-card-top(title, text, image, href = '#')
+  .card.card__compact
+    img.card__image(src=image alt=title)
+    h3.card__title= title
+    p.card__text= text
+    a.card__link(href=href) Подробнее
+
+mixin compact-card-bottom(title, text, image, href = '#')
+  .card.card__compact
+    h3.card__title= title
+    p.card__text= text
+    img.card__image(src=image alt=title)
+    a.card__link(href=href) Подробнее
+
+mixin sidebar-card-left(image, title, text, href = '#')
+  .top_row
+      img.top_img(src=image)
+  .top_left
+      h2= title
+      p= text
+      a(href=href) Подробнее
+
+mixin CarRow(game)
+    tr
+        each name in game
+            td= name
+
+mixin carTable(head, games)
+        table(border="2" cellspacing="0" cellpadding="5")
+            thead
+                tr
+                    each header in head
+                        th= header
+            tbody(align="left")
+                each game in games
+                    +CarRow(game)
+
+mixin make_level(name, options_list, checkbox_value)
+    label #{name}: 
+        select(name=name)
+            each option in options_list
+                if option.value == 0
+                    option(value=option.value, selected) #{option.text}
+                else
+                    option(value=option.value) #{option.text}
+    span  по убыванию?
+    input(type="checkbox", name="reverse", value=checkbox_value)
+    br

@@ -1,0 +1,86 @@
+extends template
+
+block nav
+    nav
+        .header
+            +createMenuTable(menu, "Список самых лучших автомобилей")
+block content
+    body
+        details
+            summary График
+            form
+                table(cellspacing="5")
+                    tr(align="center")
+                        th
+                            label(for="X") Значение по оси X
+                        br
+                        th
+                            label(for="res") Результат
+                    tr
+                        td
+                            input(type="radio" name="X" value="publisher" placeholder="Год") 
+                            span Год 
+                            br
+                            input(type="radio" name="X" value="genre" placeholder="Среднее время разгона автомобиля до 100 км/ч")
+                            span Среднее время разгона автомобиля до 100 км/ч 
+                            br
+                            input(type="radio" name="X" value="year" placeholder="Страна")
+                            sapn Страна
+                        td
+                            input(type="checkbox" name="res" value="maxmar;" placeholder="Двигатель")
+                            span Двигатель
+                            br
+                            input(type="checkbox" name="res" value="minmark" placeholder="Максимальный объем двигателя")
+                            sapn Максимальный объем двигателя
+                            br
+                            input(type="checkbox" name="res" value="count" placeholder="Минимальный объём двигателя") 
+                            span Минимальный объём двигателя
+                input(type="submit" value="Построить")
+            hr(align="left" width="20%")
+            p Здесь будет график
+
+        details
+            summary Фильтр
+            br
+            form
+                label Год: 
+                    input(type="text" name="name")
+                br
+                br
+                label Среднее время разгона автомобиля до 100 км/ч: 
+                    input(type="text" name="platform")
+                br
+                br
+                label Страна: 
+                    input(type="text" name="publisher")
+                br
+                br
+                label Максимальный объем двигателя: 
+                    input(type="text" name="Genre")
+                br
+                br
+                label Минимальный объем двигателя: 
+                    input(type="text" name="Genrik")
+                br
+                br
+                label Год от: 
+                    input(type="number" name="minyear" min="1990" max="2025")
+                label  до: 
+                    input(type="number" name="maxyear" min="2000" max="2025")
+                br
+                br
+                input(type="submit" value="Найти")
+                br
+
+        details
+            summary Сортировка
+            br
+            form
+                +make_level("Первый уровень", sortOptions, "1")
+                br
+                +make_level("Второй уровень", sortOptions, "2")
+                br
+                +make_level("Третий уровень", sortOptions, "3")
+                br
+
+        +carTable(string, s1)

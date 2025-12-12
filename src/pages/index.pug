@@ -1,0 +1,30 @@
+extends template
+block nav
+  .header
+    +createMenu(menu, "Топ автомобилей 21 века")
+
+block content
+  .top-cars
+    .top-cars__main
+      a.top-cars__link(href="building.html")
+        img.top-cars__image(src=require("../images/1204874.jpg"))
+    .top-cars__side
+      a.top-cars__link(href="#")
+        img.top-cars__image(src=require("../images/3d9b2c5f0724bc8ca939c0a664b5587c (1).jpg"))
+      a.top-cars__link(href="#")
+        img.top-cars__image(src=require("../images/i.jpg"))
+
+  .page
+    .page__primary
+      +featured-card-right('Ferrari 458 Italia', fer, src=require("../images/3d9b2c5f0724bc8ca939c0a664b5587c (1).jpg"), '#')
+
+      .card-row
+        +compact-card-top('Subaru Impreza WRX STI', su, src=require("../images/i (6).jpg"), '#')
+        +compact-card-bottom('Ford Fiesta', ford, src=require("../images/i (7).jpg"), '#')
+      +featured-card-left('Nissan GT-R', nis, src=require("../images/i (8).jpg"), '#')
+
+    .main.line
+      +sidebar-card-left(require("../images/i (1).jpg"), 'McLaren P1', lar, '#')
+      +sidebar-card-left(require("../images/i (4).jpg"), 'Toyota Prius', toy, '#')
+      +sidebar-card-left(require("../images/i (3).jpg"), 'Mini Cooper', min, '#')
+      +sidebar-card-left(require("../images/i (2).jpg"), 'Bugatti Veyron', bug, '#')
